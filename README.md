@@ -36,7 +36,7 @@ Pacote de recursos do **HorizonteCraft**, um servidor brasileiro de RPG medieval
 
 ## 💬 Comunidade
 
-Discord: https://discord.gg/BPskbuS4
+Discord: https://discord.gg/vN36fZZmHU
 
 ## 📜 Créditos e licença
 
